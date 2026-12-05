@@ -3,6 +3,15 @@
     <channel>
         <title>Scoutify</title>
         <item>
+            <title>1.5.21</title>
+            <pubDate>Sat, 05 Dec 2026 14:06:05 -0500</pubDate>
+            <sparkle:criticalUpdate sparkle:version="44"/>
+            <sparkle:version>69</sparkle:version>
+            <sparkle:shortVersionString>1.5.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/NotifyYouInc/scoutify-releases/releases/download/v1.5.21/Scoutify-1.5.21.dmg" length="3009030" type="application/octet-stream" sparkle:edSignature="4ZOW3GAE2Vto2fkh15rDf4u1IFGmVvt0+hCZ5Zm0+whEKzdFgrWz1Io4MUWz2SMyPfQtLgqPTApeqSsn0D9sAw=="/>
+        </item>
+        <item>
             <title>1.5.20</title>
             <pubDate>Sat, 05 Dec 2026 13:15:25 -0500</pubDate>
             <sparkle:criticalUpdate sparkle:version="44"/>
@@ -18,14 +27,6 @@
             <sparkle:shortVersionString>1.5.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/NotifyYouInc/scoutify-releases/releases/download/v1.5.19/Scoutify-1.5.19.dmg" length="2964539" type="application/octet-stream" sparkle:edSignature="XFL7FLxu7BXW/PT9WSQnhFTqiX/p70xDZvyGyIXA4/Rzs3zB0/DO39WIDDawFtHgWDE3uKfQZYF4X9iKkCDPDg=="/>
-        </item>
-        <item>
-            <title>1.5.18</title>
-            <pubDate>Wed, 25 Nov 2026 10:01:08 +0100</pubDate>
-            <sparkle:version>66</sparkle:version>
-            <sparkle:shortVersionString>1.5.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/NotifyYouInc/scoutify-releases/releases/download/v1.5.18/Scoutify-1.5.18.dmg" length="2962035" type="application/octet-stream" sparkle:edSignature="Q+pJsFPJ40ajnL4hgE4m8lwDHJCcKUaBT/qVQ9PWf5x8C4pJ6iFqbUXlHNWTMohXRPCmVls7g67hqmg3Mg2kDQ=="/>
         </item>
     </channel>
 </rss>
