@@ -3,6 +3,15 @@
     <channel>
         <title>Scoutify</title>
         <item>
+            <title>1.5.20</title>
+            <pubDate>Sat, 05 Dec 2026 13:15:25 -0500</pubDate>
+            <sparkle:criticalUpdate sparkle:version="44"/>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>1.5.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/NotifyYouInc/scoutify-releases/releases/download/v1.5.20/Scoutify-1.5.20.dmg" length="2984465" type="application/octet-stream" sparkle:edSignature="tfJBKxsSpMWGmRgWREGM4YtZdUMlA6taLpPH2WajLrLbVlbDMV5ODuTCCs+wYoYmNc0PbjRvLyqm7UL7jh/NAA=="/>
+        </item>
+        <item>
             <title>1.5.19</title>
             <pubDate>Wed, 25 Nov 2026 10:20:40 +0100</pubDate>
             <sparkle:version>67</sparkle:version>
@@ -17,15 +26,6 @@
             <sparkle:shortVersionString>1.5.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/NotifyYouInc/scoutify-releases/releases/download/v1.5.18/Scoutify-1.5.18.dmg" length="2962035" type="application/octet-stream" sparkle:edSignature="Q+pJsFPJ40ajnL4hgE4m8lwDHJCcKUaBT/qVQ9PWf5x8C4pJ6iFqbUXlHNWTMohXRPCmVls7g67hqmg3Mg2kDQ=="/>
-        </item>
-        <item>
-            <title>1.5.17</title>
-            <pubDate>Fri, 30 Oct 2026 13:53:29 -0400</pubDate>
-            <sparkle:criticalUpdate sparkle:version="44"/>
-            <sparkle:version>65</sparkle:version>
-            <sparkle:shortVersionString>1.5.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/NotifyYouInc/scoutify-releases/releases/download/v1.5.17/Scoutify-1.5.17.dmg" length="2957571" type="application/octet-stream" sparkle:edSignature="RD5DsRStfhI7yJ7C/wwAd0kRMybVdSgPvWl5Tqyjj/Cdma5bgJi6tPyZuoE9HKHKAbbBM0lfcwsV1aReNFAXBQ=="/>
         </item>
     </channel>
 </rss>
